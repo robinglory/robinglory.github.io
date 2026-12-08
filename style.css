@@ -29,7 +29,7 @@
 }
 
 body {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: "Inter", "Noto Sans Myanmar", -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg);
   color: var(--text-primary);
   line-height: 1.65;
@@ -199,6 +199,20 @@ body {
   margin-bottom: 1rem;
 }
 
+.card-identity {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.portal-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
 .tag {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.72rem;
@@ -264,22 +278,4 @@ body {
 
 .footer a:hover {
   color: var(--accent);
-}
-
-body {
-  font-family: "Inter", "Noto Sans Myanmar", -apple-system, BlinkMacSystemFont, sans-serif;
-}
-
-.card-identity {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-.portal-icon {
-  width: 24px;
-  height: 24px;
-  border-radius: 6px;
-  object-fit: cover;
-  border: 1px solid var(--border);
 }
